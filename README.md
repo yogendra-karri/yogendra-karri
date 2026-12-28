@@ -29,7 +29,7 @@
 | :--- | :--- | :--- |
 | 🟦 **Google** | Global Solutions Associate | Cut SQL runtime by **45%** and dashboard refresh time by **40%** across **30+ GCP environments** and **230+** agencies |
 | 🏥 **BCBS Association** | Data Engineer | Built **Airflow, Databricks, Snowflake & PySpark** pipelines with **99%+** on-time SLA and **35%** faster queries |
-| 📊 **BI & GenAI** | Analytics & Automation | Shipped **70+** client dashboards, a reusable **Looker Studio** template, and **LangChain / RAG / NL2SQL** helpers |
+| 📊 **Merkle** | Business Intelligence Developer | Built **Power BI & Excel** dashboards for insurance & claims analytics, fraud indicators, and regional KPIs |
 
 ---
 
