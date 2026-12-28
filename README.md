@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B4B,100:0F172A&height=200&section=header&text=Yogendra%20Karri&fontSize=52&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=AI%20Data%20Engineer%20%7C%20Data%20Engineer%20%7C%20Data%20Scientist%20%7C%20Data%20Analyst&descAlignY=62&descSize=18&descColor=E2E8F0" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E1B4B,100:0F172A&height=200&section=header&text=Yogendra%20Karri&fontSize=52&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=Global%20Solutions%20Associate%20%40%20Google%20%7C%20Data%20Engineer%20%7C%20BI%20Developer&descAlignY=62&descSize=18&descColor=E2E8F0" width="100%" alt="Header Banner" />
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Global+Solutions+Associate+%40+Google+(YouTube+GTM+Ads);Building+Cloud+Lakehouses+%7C+BigQuery+%C2%B7+Databricks+%C2%B7+Snowflake;Engineering+GenAI+Workflows+%7C+LangChain+%C2%B7+RAG+%C2%B7+NL2SQL;M.S.+in+Data+Science+%40+NJIT+%7C+Azure+Data+Engineer+Associate" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Global+Solutions+Associate+%40+Google+(YouTube+GTM+Ads);Data+Engineer+%26+Business+Intelligence+Developer;BigQuery+%C2%B7+Databricks+%C2%B7+Snowflake+%C2%B7+PySpark+%C2%B7+SQL;GenAI+Workflows+%7C+LangChain+%C2%B7+RAG+%C2%B7+NL2SQL" alt="Typing SVG" />
   </a>
 </p>
 
