@@ -65,7 +65,7 @@
 
 ### 📊 GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=yogendra-karri&theme=tokyo-night&hide_border=true&background=0D1117&ring=38BDF8&fire=A855F7&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=yogendra-karri&theme=tokyo-night&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=A855F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
 </p>
 
 <div align="center">
