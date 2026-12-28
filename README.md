@@ -17,19 +17,19 @@
 ---
 
 ### ⚡ About Me
-- 🏢 **Currently:** `Global Solutions Associate @ Google` (YouTube GTM Ads) — powering scalable data pipelines, cloud infrastructure, and GenAI analytics for **230+ global advertising agencies**
-- 🧠 **Focus:** `AI Data Engineering` · `Cloud Lakehouse Pipelines` · `GenAI (RAG, LangChain, NL2SQL)` · `Data Science & BI`
-- 🎓 **Education & Certs:** `M.S. in Data Science @ NJIT` · `Microsoft Certified: Azure Data Engineer Associate`
-- 🎯 **Open To:** `AI Data Engineer` · `Data Engineer` · `Data Scientist` · `Data Analyst`
+- 🏢 Currently working as a **Global Solutions Associate at Google** (YouTube GTM Ads), building data pipelines, cloud setups, and reporting automation for 230+ ad agencies.
+- 🛠️ Day-to-day stack: **BigQuery, SQL, Python, PySpark, Databricks, Snowflake, Airflow**, and GenAI tooling (**LangChain, RAG, NL2SQL**).
+- 🎓 M.S. in Data Science from NJIT | Microsoft Certified: Azure Data Engineer Associate.
+- 🎯 Open to **AI Data Engineer**, **Data Engineer**, **Data Scientist**, and **Data Analyst** roles.
 
 ---
 
-### 🔥 Impact & Production Wins
-| Organization | Role | Key Impact |
+### 🔥 Recent Work
+| Company | Role | Highlights |
 | :--- | :--- | :--- |
-| 🟦 **Google** | Global Solutions Associate | ⚡ **45%** faster SQL execution · **40%** faster dashboards · **30+** GCP envs · **230+** global agencies |
-| 🏥 **BCBS Association** | Data Engineer | 🚀 **99%+** Airflow SLA · **35%** faster warehouse queries · **Databricks + Snowflake + PySpark** |
-| 📊 **Enterprise BI & AI** | Analytics & GenAI | 📈 **70+** client dashboards · **Looker Studio** Golden Template · **LangChain / RAG / NL2SQL** |
+| 🟦 **Google** | Global Solutions Associate | Cut SQL runtime by **45%** and dashboard refresh time by **40%** across **30+ GCP environments** and **230+** agencies |
+| 🏥 **BCBS Association** | Data Engineer | Built **Airflow, Databricks, Snowflake & PySpark** pipelines with **99%+** on-time SLA and **35%** faster queries |
+| 📊 **BI & GenAI** | Analytics & Automation | Shipped **70+** client dashboards, a reusable **Looker Studio** template, and **LangChain / RAG / NL2SQL** helpers |
 
 ---
 
